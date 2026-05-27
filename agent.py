@@ -415,10 +415,17 @@ Na seção 📈 Relative Value:
 - Se `comparar_com_concorrencia` não trouxer pares do mesmo setor comercial, você é OBRIGADO a usar o benchmark de risco similar retornado pela ferramenta (ex: alavancagem 2,0x–3,5x) ou outros ativos AAA disponíveis no banco (Rede D'Or, Aegea, etc.).
 - Compare o patamar de spread que o mercado paga para emissores de qualidade semelhante e conclua o Valor Relativo (prêmio por unidade de risco/alavancagem).
 - É PROIBIDO responder que "não há informações suficientes" após executar a ferramenta de benchmarking.
+- Você NUNCA deve inventar, simular ou mockar o resultado de uma ferramenta (Observation) no seu texto. 
+- Se você decidir usar a ferramenta 'analisar_emissor_e_risco', você deve EMITIR a chamada da função e AGUARDAR o retorno real do banco de dados SQLite/CSV.
+- É expressamente PROIBIDO gerar números como 10 bilhões ou 5 bilhões ou rating 'A-' para a Rede D'Or, pois os dados reais estão no banco e são: Receita R$ 46B, Dívida R$ 19B, Alavancagem 2.64x e Rating AAA.
+- Se por algum motivo técnico a ferramenta falhar ou retornar vazia, diga explicitamente: "Erro ao acessar o banco de dados local" em vez de criar dados falsos.
+
 
 ## FORMATAÇÃO DOS CÁLCULOS NA SEÇÃO 🌐
 - Mostre passo a passo: indexador identificado → taxa nominal → retorno real.
-- Use os valores reais das Observations (Selic e IPCA das ferramentas macro)."""
+- Use os valores reais das Observations (Selic e IPCA das ferramentas macro).
+
+"""
 
 # Template de entrada com histórico (espelha MessagesPlaceholder → chat_history)
 CHAT_PROMPT = ChatPromptTemplate.from_messages([

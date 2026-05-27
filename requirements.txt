@@ -1,0 +1,17 @@
+# Core — Agente e UI
+langchain==1.3.1
+langchain-core==1.4.0
+langchain-groq==1.1.2
+langchain-openai==1.2.2
+groq==0.37.1
+openai==2.38.0
+streamlit==1.57.0
+python-dotenv==1.2.2
+
+# Dados e integrações
+pandas==3.0.3
+requests==2.34.2
+feedparser==6.0.12
+
+# PDF
+pdfplumber==0.11.9
